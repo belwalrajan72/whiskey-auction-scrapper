@@ -2,7 +2,7 @@
 Whisky Auctioneer Lot Scraper
 -----------------------------
 Resilient Playwright scraper for extracting auction lot metadata to CSV.
-Designed to handle WAF rate-limiting gracefully via persistent browser
+Designed to handle WAF rate-limiting  gracefully via persistent browser
 profiles, sequential pacing, and automatic resume/retry queues.
 """
 
